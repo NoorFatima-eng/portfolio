@@ -41,7 +41,8 @@ const projects = [
       { img: "img/scrapping.png", desc: "A workflow that scrapes YouTube video data through the Apify API for a search query. The extracted insights are processed and stored in Google Sheets for content research." },
       { img: "img/copywritefree.png", desc: "An end-to-end automation that creates and publishes YouTube Shorts from copyright-free footage, background music and AI-generated motivational quotes, then tracks everything in Google Sheets." },
       { img: "img/quotes.png", desc: "A workflow that uses AI to generate motivational quotes and stores them in Google Sheets. The quotes later feed the YouTube Shorts pipeline with no manual work." },
-      { img: "img/youtube.png", desc: "The full Shorts pipeline: AI quotes combined with copyright-free footage and music, uploaded to YouTube and tracked in Google Sheets without any manual editing." }
+      { img: "img/youtube.png", desc: "The full Shorts pipeline: AI quotes combined with copyright-free footage and music, uploaded to YouTube and tracked in Google Sheets without any manual editing." },
+             { img: "img/booking_workflow.png", desc: "A booking workflow for an AI voice agent. A Retell AI webhook sends the request to n8n, Google Calendar is checked for availability, and if the slot is free an event is created and a confirmation is returned to the agent." }
     ]
   },
   {
